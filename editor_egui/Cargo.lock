@@ -932,6 +932,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "editor_egui"
+version = "0.1.0"
+dependencies = [
+ "eframe",
+]
+
+[[package]]
 name = "eframe"
 version = "0.27.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1011,13 +1018,6 @@ dependencies = [
  "web-time",
  "webbrowser",
  "winit",
-]
-
-[[package]]
-name = "egui_demo"
-version = "0.1.0"
-dependencies = [
- "eframe",
 ]
 
 [[package]]

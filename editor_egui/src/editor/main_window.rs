@@ -1,22 +1,12 @@
 use eframe::egui;
+use crate::core;
 
-extern "C" {
-    fn Init() -> i32;
-}
-
-extern "C" {
-    fn CleanBuffer(r: f32,g: f32 , b: f32) -> i32;
-}
-
-
-fn main() -> Result<(), eframe::Error> {
+pub fn initMainWindow() -> Result<(), eframe::Error> {
 
 
     let options = eframe::NativeOptions::default();
 
-    unsafe {
-                        Init();
-    }
+    core::init_vulkan::init_vulkan();
 
     eframe::run_native(
         "Egui Minimal Demo",
@@ -65,10 +55,8 @@ impl eframe::App for MyApp {
 
                     self.str.push('1');
 
-                    unsafe {
-                        CleanBuffer(0.0, self.color, self.color);
-    }
-                    
+                    core::clean_buffer(0.0, self.color, 0.0);
+                                  
                 }
 
             ui.label(&self.str);//(format!("Counter: {}", self.counter));

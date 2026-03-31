@@ -1,6 +1,6 @@
 fn main() {
     // 👇 告诉 linker 你的 .so 在哪里
-    println!("cargo:rustc-link-search=native=../vulkan-window/build/");
+    println!("cargo:rustc-link-search=native=../vulkan/build/");
 
     // 👇 链接你的 C++ 动态库
     println!("cargo:rustc-link-lib=dylib=VulkanWindow");
@@ -10,7 +10,7 @@ fn main() {
     println!("cargo:rustc-link-lib=dylib=vulkan");
 
     //.so路径
-    println!("cargo:rustc-link-arg=-Wl,-rpath,$ORIGIN/../../../vulkan-window/build/");
+    println!("cargo:rustc-link-arg=-Wl,-rpath,$ORIGIN/../../../vulkan/build/");
     // 👇 运行时自动从当前目录找 .so（不用再 export）
     //println!("cargo:rustc-link-arg=-Wl,-rpath,$ORIGIN");
 
