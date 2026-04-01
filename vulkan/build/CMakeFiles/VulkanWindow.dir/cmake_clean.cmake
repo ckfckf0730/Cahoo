@@ -1,4 +1,6 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/VulkanWindow.dir/init.cpp.o"
+  "CMakeFiles/VulkanWindow.dir/init.cpp.o.d"
   "CMakeFiles/VulkanWindow.dir/main.cpp.o"
   "CMakeFiles/VulkanWindow.dir/main.cpp.o.d"
   "libVulkanWindow.pdb"

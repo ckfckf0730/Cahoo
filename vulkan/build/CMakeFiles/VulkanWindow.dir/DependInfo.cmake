@@ -8,7 +8,8 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/ckf/projects/vulkan-window/main.cpp" "CMakeFiles/VulkanWindow.dir/main.cpp.o" "gcc" "CMakeFiles/VulkanWindow.dir/main.cpp.o.d"
+  "/home/ckf/projects/cahoo/vulkan/init.cpp" "CMakeFiles/VulkanWindow.dir/init.cpp.o" "gcc" "CMakeFiles/VulkanWindow.dir/init.cpp.o.d"
+  "/home/ckf/projects/cahoo/vulkan/main.cpp" "CMakeFiles/VulkanWindow.dir/main.cpp.o" "gcc" "CMakeFiles/VulkanWindow.dir/main.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/ckf/projects/vulkan-window
+CMAKE_SOURCE_DIR = /home/ckf/projects/cahoo/vulkan
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/ckf/projects/vulkan-window/build
+CMAKE_BINARY_DIR = /home/ckf/projects/cahoo/vulkan/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/VulkanWindow.dir/depend.make
@@ -70,32 +70,48 @@ include CMakeFiles/VulkanWindow.dir/progress.make
 include CMakeFiles/VulkanWindow.dir/flags.make
 
 CMakeFiles/VulkanWindow.dir/main.cpp.o: CMakeFiles/VulkanWindow.dir/flags.make
-CMakeFiles/VulkanWindow.dir/main.cpp.o: /home/ckf/projects/vulkan-window/main.cpp
+CMakeFiles/VulkanWindow.dir/main.cpp.o: /home/ckf/projects/cahoo/vulkan/main.cpp
 CMakeFiles/VulkanWindow.dir/main.cpp.o: CMakeFiles/VulkanWindow.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ckf/projects/vulkan-window/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/VulkanWindow.dir/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanWindow.dir/main.cpp.o -MF CMakeFiles/VulkanWindow.dir/main.cpp.o.d -o CMakeFiles/VulkanWindow.dir/main.cpp.o -c /home/ckf/projects/vulkan-window/main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ckf/projects/cahoo/vulkan/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/VulkanWindow.dir/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanWindow.dir/main.cpp.o -MF CMakeFiles/VulkanWindow.dir/main.cpp.o.d -o CMakeFiles/VulkanWindow.dir/main.cpp.o -c /home/ckf/projects/cahoo/vulkan/main.cpp
 
 CMakeFiles/VulkanWindow.dir/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VulkanWindow.dir/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ckf/projects/vulkan-window/main.cpp > CMakeFiles/VulkanWindow.dir/main.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ckf/projects/cahoo/vulkan/main.cpp > CMakeFiles/VulkanWindow.dir/main.cpp.i
 
 CMakeFiles/VulkanWindow.dir/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VulkanWindow.dir/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ckf/projects/vulkan-window/main.cpp -o CMakeFiles/VulkanWindow.dir/main.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ckf/projects/cahoo/vulkan/main.cpp -o CMakeFiles/VulkanWindow.dir/main.cpp.s
+
+CMakeFiles/VulkanWindow.dir/init.cpp.o: CMakeFiles/VulkanWindow.dir/flags.make
+CMakeFiles/VulkanWindow.dir/init.cpp.o: /home/ckf/projects/cahoo/vulkan/init.cpp
+CMakeFiles/VulkanWindow.dir/init.cpp.o: CMakeFiles/VulkanWindow.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ckf/projects/cahoo/vulkan/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/VulkanWindow.dir/init.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanWindow.dir/init.cpp.o -MF CMakeFiles/VulkanWindow.dir/init.cpp.o.d -o CMakeFiles/VulkanWindow.dir/init.cpp.o -c /home/ckf/projects/cahoo/vulkan/init.cpp
+
+CMakeFiles/VulkanWindow.dir/init.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VulkanWindow.dir/init.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ckf/projects/cahoo/vulkan/init.cpp > CMakeFiles/VulkanWindow.dir/init.cpp.i
+
+CMakeFiles/VulkanWindow.dir/init.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VulkanWindow.dir/init.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ckf/projects/cahoo/vulkan/init.cpp -o CMakeFiles/VulkanWindow.dir/init.cpp.s
 
 # Object files for target VulkanWindow
 VulkanWindow_OBJECTS = \
-"CMakeFiles/VulkanWindow.dir/main.cpp.o"
+"CMakeFiles/VulkanWindow.dir/main.cpp.o" \
+"CMakeFiles/VulkanWindow.dir/init.cpp.o"
 
 # External object files for target VulkanWindow
 VulkanWindow_EXTERNAL_OBJECTS =
 
 libVulkanWindow.so: CMakeFiles/VulkanWindow.dir/main.cpp.o
+libVulkanWindow.so: CMakeFiles/VulkanWindow.dir/init.cpp.o
 libVulkanWindow.so: CMakeFiles/VulkanWindow.dir/build.make
 libVulkanWindow.so: /usr/lib/x86_64-linux-gnu/libvulkan.so
 libVulkanWindow.so: /usr/lib/x86_64-linux-gnu/libglfw.so.3.3
 libVulkanWindow.so: CMakeFiles/VulkanWindow.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ckf/projects/vulkan-window/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX shared library libVulkanWindow.so"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ckf/projects/cahoo/vulkan/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX shared library libVulkanWindow.so"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/VulkanWindow.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -107,6 +123,6 @@ CMakeFiles/VulkanWindow.dir/clean:
 .PHONY : CMakeFiles/VulkanWindow.dir/clean
 
 CMakeFiles/VulkanWindow.dir/depend:
-	cd /home/ckf/projects/vulkan-window/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/ckf/projects/vulkan-window /home/ckf/projects/vulkan-window /home/ckf/projects/vulkan-window/build /home/ckf/projects/vulkan-window/build /home/ckf/projects/vulkan-window/build/CMakeFiles/VulkanWindow.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/ckf/projects/cahoo/vulkan/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/ckf/projects/cahoo/vulkan /home/ckf/projects/cahoo/vulkan /home/ckf/projects/cahoo/vulkan/build /home/ckf/projects/cahoo/vulkan/build /home/ckf/projects/cahoo/vulkan/build/CMakeFiles/VulkanWindow.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/VulkanWindow.dir/depend
 

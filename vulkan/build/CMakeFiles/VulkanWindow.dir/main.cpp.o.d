@@ -1,5 +1,5 @@
 CMakeFiles/VulkanWindow.dir/main.cpp.o: \
- /home/ckf/projects/vulkan-window/main.cpp /usr/include/stdc-predef.h \
+ /home/ckf/projects/cahoo/vulkan/main.cpp /usr/include/stdc-predef.h \
  /usr/include/vulkan/vulkan.h /usr/include/vulkan/vk_platform.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h /usr/include/stdint.h \

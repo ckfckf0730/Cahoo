@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/ckf/projects/vulkan-window
+CMAKE_SOURCE_DIR = /home/ckf/projects/cahoo/vulkan
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/ckf/projects/vulkan-window/build
+CMAKE_BINARY_DIR = /home/ckf/projects/cahoo/vulkan/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ckf/projects/vulkan-window/build/CMakeFiles /home/ckf/projects/vulkan-window/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ckf/projects/cahoo/vulkan/build/CMakeFiles /home/ckf/projects/cahoo/vulkan/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ckf/projects/vulkan-window/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ckf/projects/cahoo/vulkan/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -129,6 +129,30 @@ VulkanWindow/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanWindow.dir/build.make CMakeFiles/VulkanWindow.dir/build
 .PHONY : VulkanWindow/fast
 
+init.o: init.cpp.o
+.PHONY : init.o
+
+# target to build an object file
+init.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanWindow.dir/build.make CMakeFiles/VulkanWindow.dir/init.cpp.o
+.PHONY : init.cpp.o
+
+init.i: init.cpp.i
+.PHONY : init.i
+
+# target to preprocess a source file
+init.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanWindow.dir/build.make CMakeFiles/VulkanWindow.dir/init.cpp.i
+.PHONY : init.cpp.i
+
+init.s: init.cpp.s
+.PHONY : init.s
+
+# target to generate assembly for a file
+init.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanWindow.dir/build.make CMakeFiles/VulkanWindow.dir/init.cpp.s
+.PHONY : init.cpp.s
+
 main.o: main.cpp.o
 .PHONY : main.o
 
@@ -162,6 +186,9 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... VulkanWindow"
+	@echo "... init.o"
+	@echo "... init.i"
+	@echo "... init.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"
